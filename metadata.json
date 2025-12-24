@@ -1,0 +1,7 @@
+{
+  "name": "InputBox Showcase",
+  "description": "A collection of beautifully designed input boxes with multiple action icons, using a custom color and font palette.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
